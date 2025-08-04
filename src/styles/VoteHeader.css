@@ -1,0 +1,30 @@
+.vote-header {
+  padding: 20px;
+  margin-bottom: 20px;
+  max-width: 800px;
+}
+
+.vote-header h1 {
+  margin: 0 0 10px 0;
+  font-size: 24px;
+  color: #333;
+}
+
+.vote-header p {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.vote-header button {
+  background-color: #4a90e2;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.vote-header button:hover {
+  background-color: #357abd;
+}

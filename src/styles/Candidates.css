@@ -1,0 +1,43 @@
+.candidate-card {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 15px;
+  margin-bottom: 20px;
+  background-color: #f9f9f9;
+}
+
+.candidate-card h2 {
+  margin: 0 0 10px;
+  font-size: 20px;
+  color: #222;
+}
+
+.vote-count {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.voter-list {
+  margin-top: 10px;
+}
+
+.voter-line {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.voter-line button {
+  padding: 4px 8px;
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.voter-line button:hover {
+  background-color: #c0392b;
+}
